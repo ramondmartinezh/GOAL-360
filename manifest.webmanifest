@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "GOAL 360° — Centro de gestión nacional",
+  "short_name": "GOAL 360°",
+  "description": "Sistema integral de monitoreo y gestión de GOAL",
+  "lang": "es-DO",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08121f",
+  "theme_color": "#0c1828",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "goal-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "goal-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
